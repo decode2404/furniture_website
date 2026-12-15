@@ -1,0 +1,400 @@
+[
+  {
+    "slug": "aranya-modular-sofa",
+    "name": "Aranya Modular Sofa",
+    "subtitle": "Low-profile smoked walnut plinth with hand-loomed oatmeal bouclé",
+    "category": "Seating",
+    "collectionName": "Quiet Architecture",
+    "description": "Anchored by a recessed kiln-dried Indian walnut plinth, the Aranya Modular Sofa balances generous deep-seat comfort with crisp architectural proportions tailored for urban living rooms.",
+    "craftStory": "Hand-joined in our Bengaluru atelier using wedged mortise-and-tenon timber framing and upholstered in breathable cotton-linen bouclé woven in Panipat.",
+    "priceInr": 184000,
+    "gstRate": 18,
+    "dimensionsCm": "240 W × 98 D × 72 H (Seat 41 H)",
+    "weightKg": 74.5,
+    "materials": ["Kiln-dried Indian Walnut", "Hand-loomed Cotton Bouclé", "Natural Latex Core"],
+    "careInstructions": "Vacuum upholstery weekly with a soft brush attachment. Wipe timber plinth with a dry lint-free cloth and re-oil annually.",
+    "leadTimeWeeks": 5,
+    "featured": true,
+    "inStock": true,
+    "images": [
+      {
+        "url": "/images/hero-living.jpg",
+        "alt": "Aranya Modular Sofa in oatmeal bouclé and smoked walnut styled in a sunlit ivory living room"
+      }
+    ],
+    "model3dUrl": "/models/demo-furniture.glb",
+    "variants": [
+      {
+        "name": "Oatmeal Bouclé / Smoked Walnut",
+        "finishHex": "#E6DEC8",
+        "materialNote": "Unbleached cotton-linen bouclé on dark walnut plinth",
+        "sku": "VA-ARN-OAT-01",
+        "stockCount": 6,
+        "priceDeltaInr": 0
+      },
+      {
+        "name": "Warm Olive Linen / Natural Teak",
+        "finishHex": "#6B705C",
+        "materialNote": "Belgian-blend olive linen on hand-oiled Burma teak",
+        "sku": "VA-ARN-OLV-02",
+        "stockCount": 4,
+        "priceDeltaInr": 8000
+      }
+    ]
+  },
+  {
+    "slug": "kaveri-dining-table",
+    "name": "Kaveri Pedestal Dining Table",
+    "subtitle": "Sculptural eight-seater in solid seasoned walnut",
+    "category": "Tables",
+    "collectionName": "Gathering Forms",
+    "description": "Designed around calm daily rituals and unhurried dinners, the Kaveri Table pairs a softly bullnosed solid timber top with twin fluted architectural columns.",
+    "craftStory": "Each plank is air-seasoned for fourteen months in Karnataka before hand-planing and finishing with zero-VOC matte tung oil.",
+    "priceInr": 148000,
+    "gstRate": 18,
+    "dimensionsCm": "220 W × 100 D × 75 H",
+    "weightKg": 82.0,
+    "materials": ["Solid Seasoned Walnut", "Zero-VOC Tung Oil", "Concealed Brass Levelers"],
+    "careInstructions": "Use coasters for hot vessels and wipe spills promptly with a damp cloth. Condition timber every 9 to 12 months.",
+    "leadTimeWeeks": 6,
+    "featured": true,
+    "inStock": true,
+    "images": [
+      {
+        "url": "/images/dining-sanctuary.jpg",
+        "alt": "Kaveri solid walnut dining table with sculpted pedestal legs in a calm sunlit dining room"
+      }
+    ],
+    "model3dUrl": "/models/demo-furniture.glb",
+    "variants": [
+      {
+        "name": "Smoked Walnut (220 cm)",
+        "finishHex": "#5A3E2B",
+        "materialNote": "Deep matte hand-rubbed smoked walnut",
+        "sku": "VA-KAV-WAL-01",
+        "stockCount": 5,
+        "priceDeltaInr": 0
+      },
+      {
+        "name": "Honeyed Teak (220 cm)",
+        "finishHex": "#9A744F",
+        "materialNote": "Warm raw-finish Malabar teak",
+        "sku": "VA-KAV-TEK-02",
+        "stockCount": 3,
+        "priceDeltaInr": -6000
+      }
+    ]
+  },
+  {
+    "slug": "narmada-lounge-chair",
+    "name": "Narmada Sling Lounge Chair",
+    "subtitle": "Oiled walnut frame with saddle-stitched Belgian linen cushions",
+    "category": "Seating",
+    "collectionName": "Quiet Architecture",
+    "description": "A relaxed reading silhouette featuring wide chamfered timber arms and suspended linen cushions that soften gracefully with years of use.",
+    "craftStory": "Every curve is shaped on a traditional spokeshave by senior woodworkers and bound with reinforced vegetable-tanned leather straps beneath the seat.",
+    "priceInr": 68500,
+    "gstRate": 18,
+    "dimensionsCm": "76 W × 82 D × 74 H (Seat 39 H)",
+    "weightKg": 21.0,
+    "materials": ["Oiled Indian Walnut", "Heavyweight Beige Linen", "Vegetable-tanned Bridle Strap"],
+    "careInstructions": "Removable linen covers are dry-cleanable. Dust timber frame regularly.",
+    "leadTimeWeeks": 4,
+    "featured": true,
+    "inStock": true,
+    "images": [
+      {
+        "url": "/images/hero-living.jpg",
+        "alt": "Narmada Sling Lounge Chair companion seating in a sunlit lime-plaster living space"
+      }
+    ],
+    "model3dUrl": "/models/demo-furniture.glb",
+    "variants": [
+      {
+        "name": "Sandstone Linen / Smoked Walnut",
+        "finishHex": "#D9CDBB",
+        "materialNote": "Raw stone-washed linen with smoked walnut",
+        "sku": "VA-NRM-SND-01",
+        "stockCount": 9,
+        "priceDeltaInr": 0
+      },
+      {
+        "name": "Charcoal Wool / Smoked Walnut",
+        "finishHex": "#1F1E1C",
+        "materialNote": "Brushed Himalayan wool blend",
+        "sku": "VA-NRM-CHR-02",
+        "stockCount": 5,
+        "priceDeltaInr": 4500
+      }
+    ]
+  },
+  {
+    "slug": "mandovi-platform-bed",
+    "name": "Mandovi Platform Bed",
+    "subtitle": "Low-slung oiled teak frame with cantilevered floating headboard",
+    "category": "Bedroom",
+    "collectionName": "Sanctuary Series",
+    "description": "Grounded close to the floor to expand perceived ceiling height, the Mandovi Bed brings serene horizontal lines and silent hardware-free joinery to the master bedroom.",
+    "craftStory": "Constructed using interlocking teak rails and solid brass corner keys that assemble quietly without creaking in humid coastal or dry plateau climates.",
+    "priceInr": 136000,
+    "gstRate": 18,
+    "dimensionsCm": "214 L × 192 W × 88 H (King)",
+    "weightKg": 96.0,
+    "materials": ["Seasoned Burma Teak", "Solid Brass Joinery Keys", "Breathable Slatted Base"],
+    "careInstructions": "Wipe with a lightly dampened cotton cloth along the grain. Avoid harsh chemical polishes.",
+    "leadTimeWeeks": 5,
+    "featured": true,
+    "inStock": true,
+    "images": [
+      {
+        "url": "/images/bedroom-retreat.jpg",
+        "alt": "Mandovi low-slung oiled teak platform bed dressed in ivory and beige linen in a sunlit bedroom"
+      }
+    ],
+    "model3dUrl": "/models/demo-furniture.glb",
+    "variants": [
+      {
+        "name": "King Size / Oiled Teak",
+        "finishHex": "#7B5B3E",
+        "materialNote": "Fits 72×78 inch Indian King mattress",
+        "sku": "VA-MND-KNG-01",
+        "stockCount": 4,
+        "priceDeltaInr": 0
+      },
+      {
+        "name": "Queen Size / Oiled Teak",
+        "finishHex": "#7B5B3E",
+        "materialNote": "Fits 60×78 inch Indian Queen mattress",
+        "sku": "VA-MND-QUN-02",
+        "stockCount": 7,
+        "priceDeltaInr": -14000
+      }
+    ]
+  },
+  {
+    "slug": "deccan-travertine-coffee-table",
+    "name": "Deccan Travertine Coffee Table",
+    "subtitle": "Monolithic honed stone slab with softly chamfered underside",
+    "category": "Tables",
+    "collectionName": "Earth & Stone",
+    "description": "Cut from warm vein-matched Indian stone, the Deccan Coffee Table introduces geological stillness and tactile texture at the centre of the room.",
+    "craftStory": "Quarried in Rajasthan and hand-honed to a velvety matte finish, sealed with a breathable food-safe stone protector.",
+    "priceInr": 74000,
+    "gstRate": 18,
+    "dimensionsCm": "130 W × 75 D × 34 H",
+    "weightKg": 68.0,
+    "materials": ["Honed Beige Travertine", "Breathable Matte Mineral Sealer"],
+    "careInstructions": "Clean with pH-neutral stone soap and warm water. Avoid acidic cleaners such as lemon or vinegar.",
+    "leadTimeWeeks": 4,
+    "featured": true,
+    "inStock": true,
+    "images": [
+      {
+        "url": "/images/hero-living.jpg",
+        "alt": "Deccan monolithic honed beige travertine coffee table styled in an ivory living room"
+      }
+    ],
+    "model3dUrl": "/models/demo-furniture.glb",
+    "variants": [
+      {
+        "name": "Warm Sand Travertine",
+        "finishHex": "#D9CDBB",
+        "materialNote": "Open-pore honed finish with natural fossil veining",
+        "sku": "VA-DEC-SND-01",
+        "stockCount": 5,
+        "priceDeltaInr": 0
+      }
+    ]
+  },
+  {
+    "slug": "malabar-cane-credenza",
+    "name": "Malabar Cane & Teak Credenza",
+    "subtitle": "Architectural media & dining console with hand-woven rattan doors",
+    "category": "Storage",
+    "collectionName": "Quiet Architecture",
+    "description": "Breathable hand-woven cane panels soften solid timber architecture while allowing remote signals and airflow for concealed media equipment.",
+    "craftStory": "Framed in kiln-dried teak with double-layered Assam rattan webbing and solid spun-brass pulls forged in Moradabad.",
+    "priceInr": 112000,
+    "gstRate": 18,
+    "dimensionsCm": "185 W × 46 D × 76 H",
+    "weightKg": 58.0,
+    "materials": ["Burma Teak", "Assam Rattan Cane", "Unlacquered Aged Brass"],
+    "careInstructions": "Dust cane panels with a soft dry brush. Brass hardware develops a natural living patina over time.",
+    "leadTimeWeeks": 5,
+    "featured": false,
+    "inStock": true,
+    "images": [
+      {
+        "url": "/images/craft-atelier.jpg",
+        "alt": "Malabar teak and brass joinery credenza craftsmanship detail in sunlit atelier"
+      }
+    ],
+    "model3dUrl": "/models/demo-furniture.glb",
+    "variants": [
+      {
+        "name": "Natural Teak & Aged Brass",
+        "finishHex": "#8C6849",
+        "materialNote": "Satin oil teak with woven cane lattice",
+        "sku": "VA-MLB-TEK-01",
+        "stockCount": 6,
+        "priceDeltaInr": 0
+      },
+      {
+        "name": "Smoked Walnut & Aged Brass",
+        "finishHex": "#5A3E2B",
+        "materialNote": "Dark smoked walnut stain over teak frame",
+        "sku": "VA-MLB-WAL-02",
+        "stockCount": 3,
+        "priceDeltaInr": 6500
+      }
+    ]
+  },
+  {
+    "slug": "hampi-brass-floor-lamp",
+    "name": "Hampi Architectural Floor Lamp",
+    "subtitle": "Slender unlacquered brass stem with hand-wrapped ivory linen drum",
+    "category": "Lighting",
+    "collectionName": "Luminous Objects",
+    "description": "Designed to cast an even, amber-warm evening glow across plaster walls, the Hampi Floor Lamp pairs slender turned brass proportions with a weighted stone base.",
+    "craftStory": "Turned on manual lathes by fourth-generation brass artisans in Moradabad and wired with braided cotton cord and a dimmable warm-LED E27 bulb.",
+    "priceInr": 38500,
+    "gstRate": 18,
+    "dimensionsCm": "42 Diameter × 158 H",
+    "weightKg": 11.5,
+    "materials": ["Unlacquered Brushed Brass", "Raw Ivory Linen Shade", "Honed Limestone Base"],
+    "careInstructions": "Use dry microfiber cloth on brass. Includes 2700K warm dimmable LED bulb (BIS-certified Indian plug).",
+    "leadTimeWeeks": 2,
+    "featured": true,
+    "inStock": true,
+    "images": [
+      {
+        "url": "/images/prod-floor-lamp.jpg",
+        "alt": "Hampi slender brushed brass floor lamp with ivory linen drum shade casting warm daylight shadow"
+      }
+    ],
+    "model3dUrl": "/models/demo-furniture.glb",
+    "variants": [
+      {
+        "name": "Aged Brushed Brass",
+        "finishHex": "#B08D57",
+        "materialNote": "Living unlacquered brass finish",
+        "sku": "VA-HMP-BRS-01",
+        "stockCount": 12,
+        "priceDeltaInr": 0
+      },
+      {
+        "name": "Patina Bronze",
+        "finishHex": "#4A3F35",
+        "materialNote": "Hand-darkened oil-rubbed bronze",
+        "sku": "VA-HMP-BRZ-02",
+        "stockCount": 8,
+        "priceDeltaInr": 2500
+      }
+    ]
+  },
+  {
+    "slug": "konkan-dining-chair",
+    "name": "Konkan Woven Dining Chair",
+    "subtitle": "Ergonomic curved walnut backrest with taut cane seat",
+    "category": "Seating",
+    "collectionName": "Gathering Forms",
+    "description": "Lightweight yet remarkably strong, the Konkan Chair encourages long table conversations with a steam-bent backrest and breathable woven seat.",
+    "craftStory": "Steam-bent solid timber rails joined with exposed wooden dowels and hand-tensioned natural cane webbing.",
+    "priceInr": 26500,
+    "gstRate": 18,
+    "dimensionsCm": "52 W × 54 D × 78 H (Seat 45 H)",
+    "weightKg": 6.4,
+    "materials": ["Solid Walnut", "Hand-woven Natural Cane"],
+    "careInstructions": "Avoid standing on woven cane. Wipe frame periodically with a dry cloth.",
+    "leadTimeWeeks": 3,
+    "featured": false,
+    "inStock": true,
+    "images": [
+      {
+        "url": "/images/dining-sanctuary.jpg",
+        "alt": "Konkan walnut and woven-cane dining chairs arranged around a minimalist dining table"
+      }
+    ],
+    "model3dUrl": "/models/demo-furniture.glb",
+    "variants": [
+      {
+        "name": "Smoked Walnut / Natural Cane",
+        "finishHex": "#5A3E2B",
+        "materialNote": "Matches Kaveri Dining Table finish",
+        "sku": "VA-KNK-WAL-01",
+        "stockCount": 18,
+        "priceDeltaInr": 0
+      }
+    ]
+  },
+  {
+    "slug": "chola-plinth-nightstand",
+    "name": "Chola Travertine Plinth",
+    "subtitle": "Bedside sculptural block with concealed walnut drawer",
+    "category": "Bedroom",
+    "collectionName": "Sanctuary Series",
+    "description": "A quiet monolithic bedside table combining cool Rajasthan travertine stone with a soft-close smoked walnut storage drawer.",
+    "craftStory": "Precision-mitred stone panels anchored around an internal hardwood chassis with brass dovetail accents.",
+    "priceInr": 42000,
+    "gstRate": 18,
+    "dimensionsCm": "48 W × 42 D × 46 H",
+    "weightKg": 32.0,
+    "materials": ["Honed Travertine", "Smoked Walnut Drawer", "Soft-close Brass Runners"],
+    "careInstructions": "Blot liquid spills immediately. Wipe with a soft dry or lightly damp cloth.",
+    "leadTimeWeeks": 4,
+    "featured": false,
+    "inStock": true,
+    "images": [
+      {
+        "url": "/images/bedroom-retreat.jpg",
+        "alt": "Chola travertine plinth nightstand beside an oiled teak platform bed"
+      }
+    ],
+    "model3dUrl": "/models/demo-furniture.glb",
+    "variants": [
+      {
+        "name": "Beige Travertine / Smoked Walnut",
+        "finishHex": "#D9CDBB",
+        "materialNote": "Honed stone exterior with dark walnut interior",
+        "sku": "VA-CHL-TRV-01",
+        "stockCount": 8,
+        "priceDeltaInr": 0
+      }
+    ]
+  },
+  {
+    "slug": "atelier-joinery-bench",
+    "name": "Atelier Joinery Entryway Bench",
+    "subtitle": "Exposed dovetail solid teak gallery bench",
+    "category": "Tables",
+    "collectionName": "Atelier Editions",
+    "description": "Celebrated for honest joinery, this sculptural hallway or foot-of-bed bench showcases hand-cut through-tenons and brass wedge pins.",
+    "craftStory": "Made in small numbered batches from reclaimed architectural Burma teak beams in our Bengaluru workshop.",
+    "priceInr": 49500,
+    "gstRate": 18,
+    "dimensionsCm": "150 W × 40 D × 44 H",
+    "weightKg": 28.5,
+    "materials": ["Reclaimed Burma Teak", "Solid Brass Wedges"],
+    "careInstructions": "Dust regularly and refresh with natural beeswax balm once a year.",
+    "leadTimeWeeks": 3,
+    "featured": false,
+    "inStock": true,
+    "images": [
+      {
+        "url": "/images/craft-atelier.jpg",
+        "alt": "Atelier Joinery Bench craftsmanship showcasing hand-cut teak dovetails and brass inlay"
+      }
+    ],
+    "model3dUrl": "/models/demo-furniture.glb",
+    "variants": [
+      {
+        "name": "Reclaimed Burma Teak",
+        "finishHex": "#6B4E35",
+        "materialNote": "Hand-planed satin matte grain",
+        "sku": "VA-ATJ-TEK-01",
+        "stockCount": 7,
+        "priceDeltaInr": 0
+      }
+    ]
+  }
+]
